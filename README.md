@@ -6,9 +6,10 @@ Estudiante de **Ingeniería de Software con IA**.
 Me gusta explorar cómo funciona la tecnología, aprender nuevas herramientas y llevar lo que estudio a proyectos propios.
 
 ### 🧩 Tecnologías que estoy aprendiendo
-- HTML
-- CSS
-- JavaScript
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
 ### 💻 Mis proyectos
 - [Mi portafolio](https://ivonne-09.github.io/)
