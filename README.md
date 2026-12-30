@@ -1,3 +1,4 @@
+![Banner de Alexandra](./banner-github.png)
 # ¡Hola! Soy Alexandra 
 
 Estudiante de **Ingeniería de Software con IA**.
