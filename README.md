@@ -1,4 +1,10 @@
 ![Banner de Alexandra](./banner-github.png)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1500&color=F28C28&center=true&vCenter=true&width=940&lines=Estudiante+de+Ingenier%C3%ADa+de+Software+con+IA" />
+  <br>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1500&color=B94A3B&center=true&vCenter=true&width=940&lines=Aprendiendo+%C2%B7+Explorando+%C2%B7+Creando" />
+</p>
+
 # ¡Hola! Soy Alexandra 
 
 Estudiante de **Ingeniería de Software con IA**.
