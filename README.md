@@ -5,14 +5,33 @@ Estudiante de **Ingeniería de Software con IA**.
 
 Me gusta explorar cómo funciona la tecnología, aprender nuevas herramientas y llevar lo que estudio a proyectos propios.
 
-### 🧩 Tecnologías que estoy aprendiendo
+### 🧩 Tecnologías y herramientas
+
+**Desarrollo web**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### 💻 Mis proyectos
+**Programación**
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+**Bases de datos**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+**Herramientas**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,github" />
+</p>
+
+### 💻 Mis proyectos
 <table>
   <tr>
     <td width="50%">
